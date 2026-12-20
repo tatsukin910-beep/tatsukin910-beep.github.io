@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tatsuki Nakamura (中村達希) — GitHub Pages</title>
+  <meta name="description" content="Tatsuki Nakamura (中村達希) の公式サイト、リンク一覧、CMA 理論定義 v2.1.1、および GitHub Pages 公開デモへの案内ページです。">
+  <link rel="canonical" href="https://tatsuki-nakamura.com/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #59636e;
+      --border: #d1d9e0;
+      --card-bg: #f6f8fa;
+      --link: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --card-bg: #161b22;
+        --link: #58a6ff;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2.5rem 1.25rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      line-height: 1.3;
+    }
+    .lead {
+      margin: 0 0 2rem;
+      color: var(--muted);
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+    li a {
+      display: block;
+      padding: 0.9rem 1.1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card-bg);
+      color: var(--link);
+      text-decoration: none;
+    }
+    li a:hover,
+    li a:focus-visible {
+      border-color: var(--link);
+      text-decoration: underline;
+    }
+    .label {
+      display: block;
+      font-weight: 600;
+    }
+    .url {
+      display: block;
+      font-size: 0.875rem;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    footer {
+      margin-top: 2.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tatsuki Nakamura (中村達希)</h1>
+    <p class="lead">
+      Complex Multilayered Abuse (CMA) に関する研究ポータル、理論定義 v2.1.1、および GitHub Pages 公開デモへの案内ページです。
+    </p>
+    <nav aria-label="主要リンク">
+      <ul>
+        <li>
+          <a href="https://tatsuki-nakamura.com/">
+            <span class="label">公式サイト (Official Portal)</span>
+            <span class="url">https://tatsuki-nakamura.com/</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://tatsuki-nakamura.com/links/">
+            <span class="label">リンク一覧 (Links)</span>
+            <span class="url">https://tatsuki-nakamura.com/links/</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://doi.org/10.5281/zenodo.24737914">
+            <span class="label">CMA 理論定義 v2.1.1 (Canonical Theory Definition)</span>
+            <span class="url">https://doi.org/10.5281/zenodo.24737914</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://tatsukin910-beep.github.io/live-timestamp-terminal/">
+            <span class="label">公開デモ: live-timestamp-terminal</span>
+            <span class="url">https://tatsukin910-beep.github.io/live-timestamp-terminal/</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <footer>
+      Canonical portal: <a href="https://tatsuki-nakamura.com/" style="color: inherit;">tatsuki-nakamura.com</a>
+    </footer>
+  </main>
+</body>
+</html>
